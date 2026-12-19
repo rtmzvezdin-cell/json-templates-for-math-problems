@@ -1,0 +1,67 @@
+{
+  "arifmetika": {
+    "name": "Арифметика",
+    "file": "arifmetika.json",
+    "count": 12
+  },
+  "drobi": {
+    "name": "Дроби",
+    "file": "drobi.json",
+    "count": 10
+  },
+  "protsenty": {
+    "name": "Проценты",
+    "file": "protsenty.json",
+    "count": 10
+  },
+  "uravneniya": {
+    "name": "Уравнения",
+    "file": "uravneniya.json",
+    "count": 10
+  },
+  "geometriya": {
+    "name": "Геометрия",
+    "file": "geometriya.json",
+    "count": 10
+  },
+  "dvizhenie": {
+    "name": "Движение",
+    "file": "dvizhenie.json",
+    "count": 7
+  },
+  "rabota": {
+    "name": "Работа",
+    "file": "rabota.json",
+    "count": 4
+  },
+  "logika": {
+    "name": "Логика",
+    "file": "logika.json",
+    "count": 6
+  },
+  "veroyatnost": {
+    "name": "Вероятность",
+    "file": "veroyatnost.json",
+    "count": 5
+  },
+  "proizvodnaya": {
+    "name": "Производная",
+    "file": "proizvodnaya.json",
+    "count": 5
+  },
+  "prochee": {
+    "name": "Прочее",
+    "file": "prochee.json",
+    "count": 4
+  },
+  "trigonometriya": {
+    "name": "Тригонометрия",
+    "file": "trigonometriya.json",
+    "count": 2
+  },
+  "logarifmy": {
+    "name": "Логарифмы",
+    "file": "logarifmy.json",
+    "count": 2
+  }
+}

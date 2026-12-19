@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Дроби: сложение",
+    "desc": "Сложение дробей",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_frac_add",
+    "category": "Дроби"
+  },
+  {
+    "name": "Дроби: сокращение",
+    "desc": "Сокращение дробей",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_frac_simp",
+    "category": "Дроби"
+  },
+  {
+    "name": "Дроби: вычитание",
+    "desc": "Вычитание дробей",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "{a}/{b} - {c}/{d} =",
+    "answer_expr": "str(Fraction(a,b) - Fraction(c,d))",
+    "vars": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "category": "Дроби"
+  },
+  {
+    "name": "Дроби: умножение",
+    "desc": "Умножение дробей",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "{a}/{b} × {c}/{d} =",
+    "answer_expr": "str(Fraction(a,b) * Fraction(c,d))",
+    "vars": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "category": "Дроби"
+  },
+  {
+    "name": "Дроби: деление",
+    "desc": "Деление дробей",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "{a}/{b} ÷ {c}/{d} =",
+    "answer_expr": "str(Fraction(a,b) / Fraction(c,d))",
+    "vars": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "category": "Дроби"
+  },
+  {
+    "name": "Смешанные числа",
+    "desc": "Перевод в неправильную дробь",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "{a} {b}/{c} = ? / {c}",
+    "answer_expr": "str(a * c + b)",
+    "vars": [
+      "a",
+      "b",
+      "c"
+    ],
+    "category": "Дроби"
+  },
+  {
+    "name": "Сравнение дробей",
+    "desc": "Какая дробь больше?",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "Что больше: {a}/{b} или {c}/{d}?",
+    "answer_expr": "f\"{a}/{b}\" if a/b > c/d else f\"{c}/{d}\"",
+    "vars": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "category": "Дроби"
+  },
+  {
+    "name": "Дробь от числа",
+    "desc": "Найти дробь от числа",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Найдите {a}/{b} от {c}",
+    "answer_expr": "round(c * a / b, 2)",
+    "vars": [
+      "a",
+      "b",
+      "c"
+    ],
+    "category": "Дроби"
+  },
+  {
+    "name": "Число по дроби",
+    "desc": "Найти число по его дроби",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "{a}/{b} числа равны {c}. Найдите число.",
+    "answer_expr": "round(c * b / a, 2)",
+    "vars": [
+      "a",
+      "b",
+      "c"
+    ],
+    "category": "Дроби"
+  },
+  {
+    "name": "Десятичная дробь",
+    "desc": "Перевод в десятичную",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "{a}/{b} = ? (десятичная)",
+    "answer_expr": "round(Decimal(a)/Decimal(b), 4)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Дроби"
+  }
+]

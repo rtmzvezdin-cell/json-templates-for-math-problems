@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Площадь прямоугольника",
+    "desc": "S = a·b",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Площадь прямоугольника {a}x{b} см:",
+    "answer_expr": "a * b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Теорема Пифагора",
+    "desc": "a²+b²=c²",
+    "grades": [
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Катеты: {a} и {b}. Гипотенуза:",
+    "answer_expr": "round(sqrt(a**2 + b**2), 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Катет по Пифагору",
+    "desc": "b=√(c²-a²)",
+    "grades": [
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "func_name": "tpl_pythagoras_leg",
+    "category": "Геометрия"
+  },
+  {
+    "name": "Углы треугольника",
+    "desc": "Сумма углов 180°",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "Углы треугольника: {a}° и {b}°. Третий:",
+    "answer_expr": "180 - a - b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Периметр прямоугольника",
+    "desc": "P = 2(a+b)",
+    "grades": [
+      "5",
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Периметр прямоугольника {a}x{b} см:",
+    "answer_expr": "2 * (a + b)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Периметр квадрата",
+    "desc": "P = 4a",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Периметр квадрата со стороной {a} см:",
+    "answer_expr": "4 * a",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Площадь квадрата",
+    "desc": "S = a²",
+    "grades": [
+      "5",
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Площадь квадрата со стороной {a} см:",
+    "answer_expr": "a ** 2",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Площадь треугольника",
+    "desc": "S = ah/2",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Основание {a} см, высота {b} см. Площадь:",
+    "answer_expr": "round(a * b / 2, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Объём куба",
+    "desc": "V = a³",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Объём куба с ребром {a} см:",
+    "answer_expr": "a ** 3",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Геометрия"
+  },
+  {
+    "name": "Длина окружности",
+    "desc": "C = 2πr",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Радиус круга {a} см. Длина окружности:",
+    "answer_expr": "round(2 * pi * a, 2)",
+    "vars": [
+      "a"
+    ],
+    "category": "Геометрия"
+  }
+]

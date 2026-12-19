@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Совместная работа",
+    "desc": "1/t1 + 1/t2",
+    "grades": [
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "Работа за {a} ч и {b} ч. Вместе:",
+    "answer_expr": "round((a*b)/(a+b), 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Работа"
+  },
+  {
+    "name": "Производительность",
+    "desc": "Работа / время",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Сделал {a} деталей за {b} ч. Производительность:",
+    "answer_expr": "round(a / b, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Работа"
+  },
+  {
+    "name": "Объём работы",
+    "desc": "Произв. × время",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Производительность {a} дет/ч, {b} ч работы. Всего:",
+    "answer_expr": "a * b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Работа"
+  },
+  {
+    "name": "Время работы",
+    "desc": "Работа / произв.",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Нужно сделать {a} деталей, произв. {b} дет/ч. Время:",
+    "answer_expr": "round(a / b, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Работа"
+  }
+]

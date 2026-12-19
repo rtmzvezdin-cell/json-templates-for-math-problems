@@ -1,0 +1,181 @@
+[
+  {
+    "name": "Процент от числа",
+    "desc": "% от числа",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "Найдите {a}% от {b}",
+    "answer_expr": "round(Decimal(a)*Decimal(b)/100, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "Число по %",
+    "desc": "Найти число по %",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "{a}% числа равны {b}. Найдите число.",
+    "answer_expr": "round(Decimal(b)*100/Decimal(a), 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "На сколько % больше",
+    "desc": "Разница в процентах",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "На сколько % число {a} больше числа {b}?",
+    "answer_expr": "round((a - b) * 100 / b, 1)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "На сколько % меньше",
+    "desc": "Разница в процентах",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "На сколько % число {a} меньше числа {b}?",
+    "answer_expr": "round((b - a) * 100 / b, 1)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "Скидка",
+    "desc": "Цена со скидкой",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Товар стоил {a} руб. Скидка {b}%. Новая цена:",
+    "answer_expr": "round(a * (100 - b) / 100, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "Наценка",
+    "desc": "Цена с наценкой",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Товар стоил {a} руб. Наценка {b}%. Новая цена:",
+    "answer_expr": "round(a * (100 + b) / 100, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "Процентное соотношение",
+    "desc": "Сколько % составляет часть",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "Сколько % составляет {a} от {b}?",
+    "answer_expr": "round(a * 100 / b, 1)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "Увеличение на %",
+    "desc": "Результат увеличения",
+    "grades": [
+      "7"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Число {a} увеличили на {b}%. Результат:",
+    "answer_expr": "round(a * (100 + b) / 100, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "Уменьшение на %",
+    "desc": "Результат уменьшения",
+    "grades": [
+      "7"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Число {a} уменьшили на {b}%. Результат:",
+    "answer_expr": "round(a * (100 - b) / 100, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  },
+  {
+    "name": "Исходная цена",
+    "desc": "Цена до скидки",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "После скидки {b}% товар стоит {a} руб. Цена до скидки:",
+    "answer_expr": "round(a * 100 / (100 - b), 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Проценты"
+  }
+]

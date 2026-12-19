@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Триг: значение угла",
+    "desc": "sin/cos стандартных углов",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "func_name": "tpl_trig_value",
+    "category": "Тригонометрия"
+  },
+  {
+    "name": "Триг: уравнение",
+    "desc": "sin(x)=a",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "func_name": "tpl_trig_eq",
+    "category": "Тригонометрия"
+  }
+]

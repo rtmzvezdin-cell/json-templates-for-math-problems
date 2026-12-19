@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Вероятность",
+    "desc": "P = m/n",
+    "grades": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "В мешке {a} шаров, {b} красные. Вероятность:",
+    "answer_expr": "f\"{b}/{a}\"",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Вероятность"
+  },
+  {
+    "name": "Комбинаторика",
+    "desc": "Число сочетаний",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "Вычислите C({a}, {b}):",
+    "answer_expr": "math.comb(a, b)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Вероятность"
+  },
+  {
+    "name": "Вероятность: И",
+    "desc": "P(A и B) = P(A)·P(B)",
+    "grades": [
+      "9",
+      "10"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "q_template": "P(A)={a}/{b}, P(B)={c}/{d}. P(A и B):",
+    "answer_expr": "round(a*c/(b*d), 4)",
+    "vars": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "category": "Вероятность"
+  },
+  {
+    "name": "Вероятность: НЕ",
+    "desc": "P(не A) = 1-P(A)",
+    "grades": [
+      "7",
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Вероятность события {a}/{b}. Вероятность НЕ:",
+    "answer_expr": "round(1 - a/b, 4)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Вероятность"
+  },
+  {
+    "name": "Статистика: мода",
+    "desc": "Наиболее частое",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Числа: {a}, {b}, {c}, {a}, {b}, {a}. Мода:",
+    "answer_expr": "max(set([a,b,c]), key=[a,b,c,a,b,a].count)",
+    "vars": [
+      "a",
+      "b",
+      "c"
+    ],
+    "category": "Вероятность"
+  }
+]

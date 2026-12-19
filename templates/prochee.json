@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Смеси и концентрация",
+    "desc": "Смешивание растворов",
+    "grades": [
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Hard"
+    ],
+    "q_template": "Смешали {a}г {b}% и {c}г {d}%. Итог:",
+    "answer_expr": "round((a*b + c*d)/(a + c), 2)",
+    "vars": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "category": "Прочее"
+  },
+  {
+    "name": "Масштаб",
+    "desc": "Перевод масштаба",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Масштаб 1:{a}. На карте {b} см. На местности:",
+    "answer_expr": "round(a * b / 100, 0)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Прочее"
+  },
+  {
+    "name": "Пропорция-рецепт",
+    "desc": "Ингредиенты по рецепту",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "На {a} порций нужно {b} г. На {c} порций:",
+    "answer_expr": "round(b * c / a, 1)",
+    "vars": [
+      "a",
+      "b",
+      "c"
+    ],
+    "category": "Прочее"
+  },
+  {
+    "name": "Цена за единицу",
+    "desc": "Стоимость за кг/литр",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "{a} кг стоят {b} руб. Цена за 1 кг:",
+    "answer_expr": "round(b / a, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Прочее"
+  }
+]

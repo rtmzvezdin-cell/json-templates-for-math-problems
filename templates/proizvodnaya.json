@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Производная степени",
+    "desc": "y=x^n",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Найдите производную: y = {a}x^{b}",
+    "answer_expr": "f\"y' = {a*b}x^{b-1}\"",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Производная"
+  },
+  {
+    "name": "Производная триг",
+    "desc": "sin/cos",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "func_name": "tpl_deriv_trig",
+    "category": "Производная"
+  },
+  {
+    "name": "Производная суммы",
+    "desc": "(f+g)' = f'+g'",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "y = {a}x² + {b}x. Найдите y':",
+    "answer_expr": "f\"y' = {2*a}x + {b}\"",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Производная"
+  },
+  {
+    "name": "Производная экспоненты",
+    "desc": "(e^x)' = e^x",
+    "grades": [
+      "11"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "y = e^{a}x. Найдите y':",
+    "answer_expr": "f\"y' = {a}e^{a}x\"",
+    "vars": [
+      "a"
+    ],
+    "category": "Производная"
+  },
+  {
+    "name": "Касательная",
+    "desc": "Уравнение касательной",
+    "grades": [
+      "11"
+    ],
+    "difficulties": [
+      "Hard"
+    ],
+    "q_template": "f(x)=x², x₀={a}. Уравнение касательной:",
+    "answer_expr": "f\"y = {2*a}x - {a**2}\"",
+    "vars": [
+      "a"
+    ],
+    "category": "Производная"
+  }
+]

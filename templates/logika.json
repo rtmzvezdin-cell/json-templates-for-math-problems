@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Логика: две коробки",
+    "desc": "Задачи на части",
+    "grades": [
+      "5",
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_logic_boxes",
+    "category": "Логика"
+  },
+  {
+    "name": "Логика: возраст",
+    "desc": "Задачи на возраст",
+    "grades": [
+      "5",
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "func_name": "tpl_logic_age",
+    "category": "Логика"
+  },
+  {
+    "name": "Логика: сумма-разность",
+    "desc": "По сумме и разности",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Сумма двух чисел {a}, разность {b}. Найдите числа.",
+    "answer_expr": "f\"{(a+b)//2} и {(a-b)//2}\"",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Логика"
+  },
+  {
+    "name": "Логика: цена-количество",
+    "desc": "Стоимость покупки",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Купили {a} шт по {b} руб. Сколько заплатили?",
+    "answer_expr": "a * b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Логика"
+  },
+  {
+    "name": "Логика: обратный ход",
+    "desc": "Задача с конца",
+    "grades": [
+      "6",
+      "7"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Задумали число, умножили на {a}, прибавили {b}, получили {c}. Какое число?",
+    "answer_expr": "round((c - b) / a, 2)",
+    "vars": [
+      "a",
+      "b",
+      "c"
+    ],
+    "category": "Логика"
+  },
+  {
+    "name": "Логика: чёт-нечет",
+    "desc": "Чётность чисел",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Сумма двух чётных чисел {a} и {b} — чётная?",
+    "answer_expr": "f\"{'чётная' if (a+b)%2==0 else 'нечётная'}, {a+b}\"",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Логика"
+  }
+]

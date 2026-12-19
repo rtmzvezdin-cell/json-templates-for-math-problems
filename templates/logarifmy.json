@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Логарифм: вычисление",
+    "desc": "log_a(b)",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "func_name": "tpl_log_calc",
+    "category": "Логарифмы"
+  },
+  {
+    "name": "Логарифм: уравнение",
+    "desc": "log_a(x)=b",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "func_name": "tpl_log_eq",
+    "category": "Логарифмы"
+  }
+]

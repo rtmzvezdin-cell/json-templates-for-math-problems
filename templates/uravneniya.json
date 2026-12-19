@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Пропорция",
+    "desc": "Пропорция a/x=b/c",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "func_name": "tpl_prop",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Линейное уравнение",
+    "desc": "a·x + b = c",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "func_name": "tpl_linear",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Квадратное (Виет)",
+    "desc": "x²+px+q=0",
+    "grades": [
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "func_name": "tpl_quadratic",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Система линейных",
+    "desc": "Система 2x2",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Hard"
+    ],
+    "func_name": "tpl_system",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Неравенство линейное",
+    "desc": "ax+b>0",
+    "grades": [
+      "7",
+      "8",
+      "9"
+    ],
+    "difficulties": [
+      "Medium",
+      "Hard"
+    ],
+    "func_name": "tpl_ineq_linear",
+    "category": "Уравнения"
+  },
+  {
+    "name": "Уравнение на сложение",
+    "desc": "x + a = b",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Решите: x + {a} = {b}",
+    "answer_expr": "b - a",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Уравнения"
+  },
+  {
+    "name": "Уравнение на вычитание",
+    "desc": "x - a = b",
+    "grades": [
+      "5",
+      "6"
+    ],
+    "difficulties": [
+      "Easy"
+    ],
+    "q_template": "Решите: x - {a} = {b}",
+    "answer_expr": "a + b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Уравнения"
+  },
+  {
+    "name": "Уравнение на умножение",
+    "desc": "a·x = b",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium"
+    ],
+    "q_template": "Решите: {a}x = {b}",
+    "answer_expr": "round(b / a, 2)",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Уравнения"
+  },
+  {
+    "name": "Уравнение с дробью",
+    "desc": "x/a = b",
+    "grades": [
+      "6"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Решите: x / {a} = {b}",
+    "answer_expr": "a * b",
+    "vars": [
+      "a",
+      "b"
+    ],
+    "category": "Уравнения"
+  },
+  {
+    "name": "Уравнение с модулем",
+    "desc": "|x| = a",
+    "grades": [
+      "7",
+      "8"
+    ],
+    "difficulties": [
+      "Medium"
+    ],
+    "q_template": "Решите: |x| = {a}",
+    "answer_expr": "f\"x = {a} или x = -{a}\"",
+    "vars": [
+      "a"
+    ],
+    "category": "Уравнения"
+  }
+]
